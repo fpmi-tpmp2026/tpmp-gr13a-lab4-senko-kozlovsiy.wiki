@@ -8,5 +8,3 @@
 ### Ссылки
 - [Репозиторий с кодом](https://github.com/vaannnes17/Senko-Kozlovskiy_code)
 - Презентация
-
-### Структура wiki
